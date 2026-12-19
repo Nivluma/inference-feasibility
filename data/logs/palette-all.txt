@@ -1,0 +1,27 @@
+THEORETICAL packed backbone routed experts only. Excludes additional file/index overhead.
+precision effective_bpw total_GB saving_GB ideal_32GiB_slots_at_mean ideal_240_expert_GB_token
+native 4.25 288.77783 0.0 1827.583442 4.512154
+mixed 3.85 261.59874 27.17909 2017.462241 4.08748
+3 3.5 237.817037 50.960794 2219.208466 3.715891
+2 2.5 169.869312 118.908518 3106.891852 2.654208
+mixed math rows 2 sha256 1452858e20a06c2a0e42f132bd9cd62ff205a09d02439fa9e867aef264cc3f26
+mixed copy rows 5 sha256 357dacbcd3d9832d792857beac18b4bbf08fa5b220079bc4db249a7bceda8f43
+mixed code rows 5 sha256 3f5d8099ac473dbe1b211b14e30b5c818e11a8e987f58474aee03d9506f61eb9
+mixed json rows 6 sha256 6cc69842f8ada87df1a4c1ab2e91f4f754143b95a2a029ef02f64929e4c13a40
+mixed visible count 14 native_hits 13 trial_hits 13 argmax_agreement 14 identical_vectors 0 PPL 1.2365291354025352 1.2277169556684253 mean_KL_nats 0.006110153756158545 max_KL_nats 0.06613868055862507
+mixed EOS count 4 native_hits 4 trial_hits 4 argmax_agreement 4 identical_vectors 0 PPL 1.000015679968357 1.0000697290937839 mean_KL_nats 3.379668484969912e-05 max_KL_nats 0.00011927124173194891
+mixed route_sets_equal 1491 of 3040 shared_ids 16250 of 18240
+3 math rows 2 sha256 9fc0fa774b8921205158aba617e6cff21ae35a097356ba48d3d411047fe18446
+3 copy rows 5 sha256 c468e2c4b31c05f730e5c0be5072da7bb766d3cb9b391dcac0d532f4b1c6f133
+3 code rows 5 sha256 677de3c8168fdc4401c2a34a91564f7bd607952309967b51a4a7ec3516d2a499
+3 json rows 6 sha256 14f7b5fe8947489678bb07876bd881403f83c030dba295b0d297bdfb077f38d5
+3 visible count 14 native_hits 13 trial_hits 13 argmax_agreement 14 identical_vectors 0 PPL 1.2365291354025352 1.155724949390455 mean_KL_nats 0.01645928650598333 max_KL_nats 0.21519197658754163
+3 EOS count 4 native_hits 4 trial_hits 4 argmax_agreement 4 identical_vectors 0 PPL 1.000015679968357 1.000199877853594 mean_KL_nats 0.00015114781744219753 max_KL_nats 0.0005110854999188461
+3 route_sets_equal 1004 of 3040 shared_ids 15376 of 18240
+2 math rows 2 sha256 a2078a43c14f87bd9e0776f4506e8bf2c4c716ebf13cd399c51756c274c7bf1c
+2 copy rows 5 sha256 08c35cab403dac3de7bafc29e6ac702d37bc18f0cf5923583f05121ee56ea334
+2 code rows 5 sha256 39b33a9f8113e4d63156f7c4ed4c93490b4cefe9f8713fbbe47df72d71f42d2d
+2 json rows 6 sha256 626b31aa2eadbd2a6048ddb1c49e13a775c09fbeedf72197bba6ab61513f3642
+2 visible count 14 native_hits 13 trial_hits 13 argmax_agreement 13 identical_vectors 0 PPL 1.2365291354025352 1.1589952450128231 mean_KL_nats 0.04047375006693562 max_KL_nats 0.4820710790089306
+2 EOS count 4 native_hits 4 trial_hits 4 argmax_agreement 4 identical_vectors 0 PPL 1.000015679968357 1.000457760129481 mean_KL_nats 0.00039705020567696377 max_KL_nats 0.0013890562617093578
+2 route_sets_equal 681 of 3040 shared_ids 14378 of 18240

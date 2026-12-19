@@ -1,0 +1,101 @@
+Derived workloads. Linear and useful attention/index products only.
+Excludes normalization, quantization, softmax, HC mixing beyond linear projections, and other overhead.
+Throughput is end-to-end delivered useful work across two nodes, including CPU. No GPU peak inference.
+PASS logs/extended-v5-24.log decode+EOS byte ledgers 79 all Metal dispatches N1/N2 145759 22424
+visible gaps 78 mean per-gap FLOPs, logical bytes and dispatches {'dense_B': 8522661440.0, 'matmul': 32259768320.0, 'F8_E4M3': 662.0, 'peer_B': 3358720000.0, 'BF16': 79.0, 'routed_B': 4512153600.0, 'I8': 960.0, 'rows_B': 22912.0, 'attention': 637009920.0, 'index': 3747840.0}
+accounted GFLOP/gap 32.900526 observed useful GFLOP/s 6.53474
+target_TPS accounted_TFLOP/s total_Metal_dispatches/s budget_us_per_dispatch_if_serial
+1 0.032901 1701.0 587.8895
+3 0.098702 5103.0 195.9632
+5 0.164503 8505.0 117.5779
+10 0.329005 17010.0 58.7889
+20 0.658011 34020.0 29.3945
+30 0.987016 51030.0 19.5963
+40 1.316021 68040.0 14.6972
+50 1.645026 85050.0 11.7578
+60 1.974032 102060.0 9.7982
+70 2.303037 119070.0 8.3984
+PASS logs/extended-v5-32.log decode+EOS byte ledgers 79 all Metal dispatches N1/N2 145759 22424
+visible gaps 78 mean per-gap FLOPs, logical bytes and dispatches {'dense_B': 8522661440.0, 'matmul': 32259768320.0, 'F8_E4M3': 662.0, 'peer_B': 3358720000.0, 'BF16': 79.0, 'routed_B': 4512153600.0, 'I8': 960.0, 'rows_B': 22912.0, 'attention': 637009920.0, 'index': 3747840.0}
+accounted GFLOP/gap 32.900526 observed useful GFLOP/s 7.07905
+target_TPS accounted_TFLOP/s total_Metal_dispatches/s budget_us_per_dispatch_if_serial
+1 0.032901 1701.0 587.8895
+3 0.098702 5103.0 195.9632
+5 0.164503 8505.0 117.5779
+10 0.329005 17010.0 58.7889
+20 0.658011 34020.0 29.3945
+30 0.987016 51030.0 19.5963
+40 1.316021 68040.0 14.6972
+50 1.645026 85050.0 11.7578
+60 1.974032 102060.0 9.7982
+70 2.303037 119070.0 8.3984
+PASS logs/extended-v6-direct.log decode+EOS byte ledgers 79 all Metal dispatches N1/N2 145759 22424
+visible gaps 78 mean per-gap FLOPs, logical bytes and dispatches {'dense_B': 8522661440.0, 'matmul': 32259768320.0, 'F8_E4M3': 662.0, 'peer_B': 3358720000.0, 'BF16': 79.0, 'routed_B': 4512153600.0, 'I8': 960.0, 'rows_B': 22912.0, 'attention': 637009920.0, 'index': 3747840.0}
+accounted GFLOP/gap 32.900526 observed useful GFLOP/s 7.19146
+target_TPS accounted_TFLOP/s total_Metal_dispatches/s budget_us_per_dispatch_if_serial
+1 0.032901 1701.0 587.8895
+3 0.098702 5103.0 195.9632
+5 0.164503 8505.0 117.5779
+10 0.329005 17010.0 58.7889
+20 0.658011 34020.0 29.3945
+30 0.987016 51030.0 19.5963
+40 1.316021 68040.0 14.6972
+50 1.645026 85050.0 11.7578
+60 1.974032 102060.0 9.7982
+70 2.303037 119070.0 8.3984
+PASS logs/extended-v6-dense.log decode+EOS byte ledgers 79 all Metal dispatches N1/N2 145759 22424
+visible gaps 78 mean per-gap FLOPs, logical bytes and dispatches {'dense_B': 8522661440.0, 'matmul': 32259768320.0, 'F8_E4M3': 662.0, 'peer_B': 3358720000.0, 'BF16': 79.0, 'routed_B': 4512153600.0, 'I8': 960.0, 'rows_B': 22912.0, 'attention': 637009920.0, 'index': 3747840.0}
+accounted GFLOP/gap 32.900526 observed useful GFLOP/s 7.98069
+target_TPS accounted_TFLOP/s total_Metal_dispatches/s budget_us_per_dispatch_if_serial
+1 0.032901 1701.0 587.8895
+3 0.098702 5103.0 195.9632
+5 0.164503 8505.0 117.5779
+10 0.329005 17010.0 58.7889
+20 0.658011 34020.0 29.3945
+30 0.987016 51030.0 19.5963
+40 1.316021 68040.0 14.6972
+50 1.645026 85050.0 11.7578
+60 1.974032 102060.0 9.7982
+70 2.303037 119070.0 8.3984
+PASS logs/extended-v6-1536.log decode+EOS byte ledgers 79 all Metal dispatches N1/N2 145759 22424
+visible gaps 78 mean per-gap FLOPs, logical bytes and dispatches {'dense_B': 8522661440.0, 'matmul': 32259768320.0, 'F8_E4M3': 662.0, 'peer_B': 3358720000.0, 'BF16': 79.0, 'routed_B': 4512153600.0, 'I8': 960.0, 'rows_B': 22912.0, 'attention': 637009920.0, 'index': 3747840.0}
+accounted GFLOP/gap 32.900526 observed useful GFLOP/s 8.11573
+target_TPS accounted_TFLOP/s total_Metal_dispatches/s budget_us_per_dispatch_if_serial
+1 0.032901 1701.0 587.8895
+3 0.098702 5103.0 195.9632
+5 0.164503 8505.0 117.5779
+10 0.329005 17010.0 58.7889
+20 0.658011 34020.0 29.3945
+30 0.987016 51030.0 19.5963
+40 1.316021 68040.0 14.6972
+50 1.645026 85050.0 11.7578
+60 1.974032 102060.0 9.7982
+70 2.303037 119070.0 8.3984
+PASS logs/extended-v6-2560.log decode+EOS byte ledgers 79 all Metal dispatches N1/N2 145759 22424
+visible gaps 78 mean per-gap FLOPs, logical bytes and dispatches {'dense_B': 8522661440.0, 'matmul': 32259768320.0, 'F8_E4M3': 662.0, 'peer_B': 3358720000.0, 'BF16': 79.0, 'routed_B': 4512153600.0, 'I8': 960.0, 'rows_B': 22912.0, 'attention': 637009920.0, 'index': 3747840.0}
+accounted GFLOP/gap 32.900526 observed useful GFLOP/s 8.20672
+target_TPS accounted_TFLOP/s total_Metal_dispatches/s budget_us_per_dispatch_if_serial
+1 0.032901 1701.0 587.8895
+3 0.098702 5103.0 195.9632
+5 0.164503 8505.0 117.5779
+10 0.329005 17010.0 58.7889
+20 0.658011 34020.0 29.3945
+30 0.987016 51030.0 19.5963
+40 1.316021 68040.0 14.6972
+50 1.645026 85050.0 11.7578
+60 1.974032 102060.0 9.7982
+70 2.303037 119070.0 8.3984
+PASS logs/prose-v5-peer-r2.log decode+EOS byte ledgers 54 all Metal dispatches N1/N2 94117 15320
+visible gaps 53 mean per-gap FLOPs, logical bytes and dispatches {'dense_B': 8522657694.1887, 'matmul': 32259764610.4151, 'F8_E4M3': 662.0, 'peer_B': 3358720000.0, 'BF16': 79.0, 'routed_B': 4512153600.0, 'I8': 960.0, 'rows_B': 22912.0, 'attention': 370201735.2453, 'index': 2176908.0755}
+accounted GFLOP/gap 32.632143 observed useful GFLOP/s 6.0677
+target_TPS accounted_TFLOP/s total_Metal_dispatches/s budget_us_per_dispatch_if_serial
+1 0.032632 1701.0 587.8895
+3 0.097896 5103.0 195.9632
+5 0.163161 8505.0 117.5779
+10 0.326321 17010.0 58.7889
+20 0.652643 34020.0 29.3945
+30 0.978964 51030.0 19.5963
+40 1.305286 68040.0 14.6972
+50 1.631607 85050.0 11.7578
+60 1.957929 102060.0 9.7982
+70 2.28425 119070.0 8.3984

@@ -1,0 +1,124 @@
+{
+  "parent": "b2a70d8f89091a067b597504f0c937904c83813a",
+  "revision": "e16033bb865f15aa492b7ab4a8d97c23ed5d88a3",
+  "shards": [
+    {
+      "name": "DeepSeek-V4.1-Flash-1214-GSQ-RCO-Q2_K-Fast-00001-of-00007.gguf",
+      "same_sha256": true,
+      "base_sha256": "ae90552d2c00f310c0488c5fb4dc6819c1773b27c51b0fe40c9bf9ccec58b41c"
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash-1214-GSQ-RCO-Q2_K-Fast-00002-of-00007.gguf",
+      "same_sha256": true,
+      "base_sha256": "88b0e2a33ccf45dc836aeeba101f00b66af255c675dcece7e72c59fad96d0c84"
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash-1214-GSQ-RCO-Q2_K-Fast-00003-of-00007.gguf",
+      "same_sha256": true,
+      "base_sha256": "b3540b5769fe93263ecaad4d231cfc66cc68bc777b9f333193ba228578530b93"
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash-1214-GSQ-RCO-Q2_K-Fast-00004-of-00007.gguf",
+      "same_sha256": false,
+      "base_sha256": "6516c79565c8fe215890e872975281201458207124fb4ea69d700867d1e0ea53"
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash-1214-GSQ-RCO-Q2_K-Fast-00005-of-00007.gguf",
+      "same_sha256": false,
+      "base_sha256": "5221c75c3660224dc50ed5f585fba58c7407b885c9ab4faa050b14b0ddc1adb2"
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash-1214-GSQ-RCO-Q2_K-Fast-00006-of-00007.gguf",
+      "same_sha256": false,
+      "base_sha256": "6a6647d06d6c829b08c46d67513c93fa64372d4c729a2249dffd3508f19d990b"
+    },
+    {
+      "name": "DeepSeek-V4.1-Flash-1214-GSQ-RCO-Q2_K-Fast-00007-of-00007.gguf",
+      "same_sha256": false,
+      "base_sha256": "d7cfdb1dafd22b659466d27a4d3b67873d76bab1590d5dbb13fda52a254df845"
+    }
+  ],
+  "samples": [
+    {
+      "tensor": "per_layer_token_embd.weight",
+      "row": 384011425,
+      "format": "IQ4_NL",
+      "offset": 55297645392,
+      "bytes": 144,
+      "base": "dd601b15f35a3528be265415fd310c1be8a3ef0d03b0513ccb655f0b05697f43",
+      "edited": "dd601b15f35a3528be265415fd310c1be8a3ef0d03b0513ccb655f0b05697f43",
+      "different_bytes": 0
+    },
+    {
+      "tensor": "blk.0.attn_output_b.weight",
+      "row": 2560,
+      "format": "Q5_K",
+      "offset": 495377472,
+      "bytes": 5632,
+      "base": "357a14cc4c0c83b981e5a1ac5630c820d0d4af0a881e3bf1d0efb0c2176b3c0b",
+      "edited": "801262963cc093cee2ec940275ae1aaee23c23cb34058ec9fdbbcd3d3419d920",
+      "different_bytes": 791
+    },
+    {
+      "tensor": "blk.0.ffn_gate_exps.weight",
+      "row": 1152,
+      "format": "Q2_K",
+      "offset": 2042004800,
+      "bytes": 1680,
+      "base": "1c65a2f622604b00947480d6894b55a38e9abb0435892f26e29f171ab23f8952",
+      "edited": "1c65a2f622604b00947480d6894b55a38e9abb0435892f26e29f171ab23f8952",
+      "different_bytes": 0
+    },
+    {
+      "tensor": "blk.8.ffn_down_exps.weight",
+      "row": 2560,
+      "format": "Q3_K",
+      "offset": 37374167872,
+      "bytes": 990,
+      "base": "656b97aa86419bde73bca9af7a2539ad82094ab091a339fb56e3336388acad59",
+      "edited": "656b97aa86419bde73bca9af7a2539ad82094ab091a339fb56e3336388acad59",
+      "different_bytes": 0
+    },
+    {
+      "tensor": "blk.14.engram_kv.weight",
+      "row": 12800,
+      "format": "Q5_K",
+      "offset": 16913130912,
+      "bytes": 4224,
+      "base": "6f7505526451042441db3b2d14663bbd7042af1c29139918423c097644e3a8c6",
+      "edited": "6f7505526451042441db3b2d14663bbd7042af1c29139918423c097644e3a8c6",
+      "different_bytes": 0
+    },
+    {
+      "tensor": "blk.14.engram_kv.weight",
+      "row": 23040,
+      "format": "Q5_K",
+      "offset": 16956384672,
+      "bytes": 4224,
+      "base": "cb498cc47c9ff6f2314590fe7f6cde4ff71cb4338d8989064f818d50372afd2d",
+      "edited": "7a331c01625b284285900c4b1468ef81b43dcc4521e2b9cc04eb468dcf4dea33",
+      "different_bytes": 389
+    },
+    {
+      "tensor": "blk.23.ffn_down_exps.weight",
+      "row": 2560,
+      "format": "Q4_K",
+      "offset": 11694796480,
+      "bytes": 1296,
+      "base": "cbe6a804fcc37d8769015dd70796092e0c1268cf9d39e874d7f394fc068a5d77",
+      "edited": "cbe6a804fcc37d8769015dd70796092e0c1268cf9d39e874d7f394fc068a5d77",
+      "different_bytes": 0
+    },
+    {
+      "tensor": "blk.39.ffn_down_shexp.weight",
+      "row": 2560,
+      "format": "Q5_K",
+      "offset": 43589531040,
+      "bytes": 1584,
+      "base": "6e62c519dfe5ddb56fac3d7e939b8442e90ae8c492a9e32eeeb950403d4005b5",
+      "edited": "0e93de38ecb3830162a97dac0a22ab88e0d491c26854b1cba0fcb113a372d3a1",
+      "different_bytes": 294
+    }
+  ],
+  "changed_sites": 82
+}

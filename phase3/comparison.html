@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Warpgrid Phase 3 feasibility</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:var(--foreground,#233348);font:14px/1.4 var(--font-sans,system-ui)}
+nav{display:flex;gap:6px;flex-wrap:wrap}button{cursor:pointer;background:transparent;color:inherit;font:inherit;font-size:13px;border:1px solid var(--border,#b7c4cf);border-radius:6px;padding:5px 9px}
+button[aria-pressed=true]{font-weight:650;background:var(--secondary,#d7e7f4)}
+h3{font-size:14px;margin:14px 0 10px}
+.row{display:grid;grid-template-columns:minmax(96px,24%) 1fr 52px;align-items:center;height:34px;gap:8px;font-size:13px}
+.t{height:13px;position:relative;background:var(--secondary,#e2e8ef)}
+.b{height:100%;background:var(--chart-1,#238370)}
+.num{font-variant-numeric:tabular-nums;text-align:right}
+small{display:block;font-size:12px;color:var(--muted-foreground,#516379);margin-top:10px}
+</style>
+<nav><button aria-pressed="true">Decode scenarios</button><button>Active weights</button><button>Checkpoint size</button></nav>
+<h3></h3><div id="plot"></div><small></small>
+<script>
+const rows=[['Native 1214',.297669,13.035,510.297],['Q2_K-Fast',.4020,8.780,303.704,.3081,.4951],['IQ2_XS',.4166,8.600,292.167,.3193,.5139],['IQ2_XXS',.4759,7.925,248.992,.3645,.5911],['IQ1_M',.5045,7.652,231.474,.3863,.6287]];
+function show(k){
+ document.querySelectorAll('button').forEach((btn,i)=>btn.setAttribute('aria-pressed',i===k-1))
+ const max=[0,.7,14,550][k],pct=n=>(100*n/max)+'%'
+ document.querySelector('h3').textContent=['','Tokens/s across 202 ordinary decode intervals','Logical GB per single-token step','GB for the text model'][k]
+ document.getElementById('plot').innerHTML=rows.map((r,i)=>{
+ const b=k===1&&i?'<div style="position:absolute;top:2px;height:9px;background:var(--chart-1,#2681bb);opacity:.48;left:'+pct(r[4])+';width:'+pct(r[5]-r[4])+'"></div><div style="position:absolute;top:-3px;height:19px;border-left:3px solid var(--foreground,#122435);left:'+pct(r[1])+'"></div>':'<div class="b" style="width:'+pct(r[k])+';'+(i?'':'background:var(--muted-foreground,#6e7989)')+'"></div>'
+ return '<div class="row"><div>'+r[0]+'</div><div class="t">'+b+'</div><span class="num">'+r[k].toFixed(k===1?3:k===2?2:1)+'</span></div>'
+ }).join('')
+ document.querySelector('small').textContent=['','Only native throughput was measured. The bars for GGUF show conservative through optimistic scenarios. Vertical marks show central estimates. Same assumed kernel costs across variants. Routing and quality may change.','One use of each active packed weight, before cache or speculative reuse. Includes six experts per layer.','All four GGUF builds use the same IQ4_NL Engram table. Their sizes exclude the optional draft and vision files. The original checkpoint includes those components.'][k]
+}
+document.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>show(i+1));show(1)
+</script></html>

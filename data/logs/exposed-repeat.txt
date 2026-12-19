@@ -1,0 +1,7 @@
+Per visible gap in seconds. Excludes prefill and EOS. Includes first decode plan creation.
+cold + scratch + dense + io_other = io. io + gemv + other = wall.
+scratch measures the foreground join and merge after cold. dense measures lookahead take.
+io_other includes non-lookahead fetches, staging, write overhead and peer joins.
+Background dense service overlaps foreground. Final column is logical local dense GB per gap.
+run gaps wall io cold scratch dense io_other gemv other service local_dense_gb
+extended-v6-repeat 78 4.011051 2.574744 1.251603 0.657523 0.050554 0.615064 0.713154 0.723153 0.450085 2.479785
